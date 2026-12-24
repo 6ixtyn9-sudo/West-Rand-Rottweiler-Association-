@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Libre+Franklin:wght@400;500;600;700&display=swap">
   <noscript><style>.faq-item__panel { grid-template-rows: 1fr !important; }</style></noscript>
   <style>
-/* West Rand Rottweiler Association — built on the Ace Bear design system:
+/* West Rand Rottweiler Association: built on a proven design system:
    same tokens, header, hero, sections and footer patterns. */
 :root {
   --navy: #141414;
@@ -595,7 +595,7 @@ html.theme-ready .site-header {
   transition: background-color 0.45s ease, border-color 0.45s ease, box-shadow 0.35s ease;
 }
 
-/* ---------- FAQ (adopted from Ace Bear) ---------- */
+/* ---------- FAQ ---------- */
 .section--faq { background: var(--white); border-block: 1px solid var(--line); }
 .faq__grid {
   display: grid;
@@ -1286,8 +1286,9 @@ p { text-wrap: pretty; }
           <img class="brand__mark--light" src="assets/mark-light.png?v=6" width="700" height="469" alt="WRRA logo: Rottweiler standing in complete side profile facing right, natural undocked tail" loading="lazy" decoding="async">
           <img class="brand__mark--dark" src="assets/mark-light.png?v=6" width="700" height="469" alt="" aria-hidden="true" loading="lazy" decoding="async">
         </span>
-        <p>No public claims are made about any K9 recipient; no recipient name, logo, or “partner” language is used.
-        Rottweilers only. Separate from Ace Bear Security. Nothing on this site constitutes a commitment.</p>
+        <p>WRRA is a non-profit association. Our mission is not profit: it is to put a dent in crime,
+        reduce unnecessary deaths among officers in blue, and help where no human can safely go.
+        We breed, raise and supply welfare-audited Rottweilers, and we make no public claims about any K9 recipient.</p>
       </div>
 
       <nav class="site-footer__col" aria-label="Footer navigation">
@@ -1321,7 +1322,7 @@ p { text-wrap: pretty; }
           <li>Unofficial pilot</li>
           <li>wra.co.za</li>
           <li>Rottweilers only</li>
-          <li>Separate from Ace Bear Security</li>
+          <li>Non-profit association</li>
         </ul>
       </div>
     </div>
@@ -1329,7 +1330,7 @@ p { text-wrap: pretty; }
     <div class="wrap site-footer__bar">
       <p>© <span id="current-year">2026</span> West Rand Rottweiler Association. Unofficial pilot, not an official programme.</p>
       <p class="site-footer__bar-right">
-        <span>Separate from Ace Bear Security</span>
+        <span>Putting a dent in crime</span>
         <a href="#top">Back to top ↑</a>
       </p>
     </div>
@@ -1403,7 +1404,7 @@ p { text-wrap: pretty; }
       onScroll();
     })();
     (function () {
-      /* FAQ accordion (adopted from Ace Bear): one answer at a time, first open by default. */
+      /* FAQ accordion: one answer at a time, first open by default. */
       var faqButtons = document.querySelectorAll('.faq-item__button');
       faqButtons.forEach(function (button) {
         var panelId = button.getAttribute('aria-controls');
