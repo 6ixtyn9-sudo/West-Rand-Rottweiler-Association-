@@ -346,7 +346,7 @@ input, textarea { caret-color: var(--accent); }
 
 .hero__panel {
   margin: 0;
-  background: #EDEDE6;
+  background: var(--navy);
   padding: clamp(34px, 4.5vw, 58px);
   border-radius: var(--radius);
   box-shadow: var(--shadow-card);
@@ -356,7 +356,7 @@ input, textarea { caret-color: var(--accent); }
   content: "";
   position: absolute;
   inset: 12px;
-  border: 1px solid rgba(20, 20, 20, 0.28);
+  border: 1px solid var(--line-light);
   pointer-events: none;
 }
 .hero__panel img { width: 100%; height: auto; }
@@ -366,12 +366,12 @@ input, textarea { caret-color: var(--accent); }
   gap: 16px;
   margin-top: 30px;
   padding-top: 18px;
-  border-top: 1px solid rgba(20, 20, 20, 0.25);
+  border-top: 1px solid var(--line-light);
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #262626;
+  color: var(--muted-light);
 }
 
 .credential-strip {
@@ -1022,7 +1022,7 @@ p { text-wrap: pretty; }
         </div>
 
         <figure class="hero__panel reveal" aria-label="WRRA logo">
-          <img src="assets/logo.png?v=7" width="700" height="620" fetchpriority="high" alt="WRRA logo: Rottweiler standing in complete side profile facing right, natural undocked tail, tan markings, above the stacked wordmark">
+          <img src="assets/logo-light.png?v=7" width="700" height="620" fetchpriority="high" alt="WRRA logo: Rottweiler standing in complete side profile facing right, natural undocked tail, tan markings, above the stacked wordmark">
           <figcaption class="hero__panel-caption">
             <span>Rottweilers only</span>
             <span>Unofficial · no recipient branding</span>
