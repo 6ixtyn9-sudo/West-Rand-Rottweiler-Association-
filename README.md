@@ -78,8 +78,8 @@ This is the single most important rule in the project.
 | `cost-model.md` | Target **under R100,000 per accepted prospect** (Guide-Dogs >R100k is the benchmark to beat). Formula, sensitivity, quotes to validate. |
 | `sponsor-playbook.md` | Private-banking outreach protocol: research file → 30-sec brief → meeting → recap email → action plan. Includes Gift of the Givers pitch outline. |
 | `sponsor-outreach-log.csv` | Outreach pipeline: company, CSI focus, decision-maker, warm intro, ask, recap link, status, next step. |
-| `index.html` | One-page public site (static, free-hosting ready). Placeholder branding. No fake testimonials, no official-programme claims, no owned-domain claims. |
-| `assets/logo.svg` | WRRA logo placeholder: Rottweiler + shield, distinct from Ace Bear, **no police insignia**. |
+| `index.html` | One-page public site (static, free-hosting ready) with day/night theming: light first paint, stored preference, sun/moon toggle. No fake testimonials, no official-programme claims, no owned-domain claims. |
+| `assets/logo.svg`, `assets/logo-light.svg`, `assets/logo-lockup.svg` | WRRA mark: Rottweiler head in profile inside a shield — light/dark variants plus horizontal lockup (mark + wordmark), gold eye signature. No insignia. |
 
 ## 6. Honesty rules baked into this repo
 
