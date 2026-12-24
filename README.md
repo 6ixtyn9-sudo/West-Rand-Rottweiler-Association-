@@ -79,7 +79,7 @@ This is the single most important rule in the project.
 | `sponsor-playbook.md` | Private-banking outreach protocol: research file → 30-sec brief → meeting → recap email → action plan. Includes Gift of the Givers pitch outline. |
 | `sponsor-outreach-log.csv` | Outreach pipeline: company, CSI focus, decision-maker, warm intro, ask, recap link, status, next step. |
 | `index.html` | One-page public site (static, free-hosting ready) with day/night theming: light first paint, stored preference, sun/moon toggle. No fake testimonials, no official-programme claims, no owned-domain claims. |
-| `assets/logo.svg`, `assets/logo-light.svg`, `assets/logo-lockup.svg`, `assets/favicon.svg` | WRRA mark: whole-body male Rottweiler in side profile — standing, natural drop ears, natural long tail — above the stacked wordmark. Dark/light variants plus hero lockup and head-crop favicon, single gold eye signature. No shield, no badge, no insignia. |
+| `assets/logo.png`, `assets/logo-light.png`, `assets/logo-lockup.png`, `assets/favicon.png` | WRRA mark: male Rottweiler standing in complete side profile facing right — natural undocked tail (docking is illegal in South Africa), natural drop ears, blocky muzzle, tan markings — above the stacked wordmark. Dog cutouts (`assets/dog.png`, `assets/dog-light.png`) power the header, hero and footer. Dark/light variants plus hero lockup and whole-body favicon, single living eye signature. No shield, no badge, no insignia. |
 
 ## 6. Honesty rules baked into this repo
 
