@@ -1,8 +1,8 @@
-# WRRA Custodian Scorecard — Applicant Selection (V1)
+# WRRA Custodian Scorecard
 
 > Model: SA Guide-Dogs–style applicant selection.
 > Purpose: choose custodians **on merit**, transparently, before any dog is placed.
-> Companion: `standards-v1.md` (ownership & custody model), `dog-ledger.csv` (`custodian`).
+> Companion: `standards.md` (ownership & custody model), `dog-ledger.csv` (`custodian`).
 
 A **custodian** is an approved home that cares for an association dog (typically a dam, a
 raising puppy, or a retired dog) under supervision. Custodians get **feed / vet / training /
@@ -37,7 +37,7 @@ interview** and reviewed by the board.
 | 9 | **Willingness to accept monthly checks** | Agrees to supervisor + vet visits, unannounced OK | Signed |
 | 10 | **No-breeding contract acceptance** | Signs no-breeding / sterilisation-delayed plan | Signed |
 | 11 | **Transport availability** | Can move dog to vet/assessment/handover | Confirmed |
-| 12 | **Alignment with mission (paper-first, quiet)** | Understands SAPS boundary, no public claims, low hype | Interview |
+| 12 | **Alignment with mission (paper-first, quiet)** | Understands pilot boundary, no public claims, low hype | Interview |
 
 ## 3. Automatic red-flag disqualifiers (any one = decline, regardless of score)
 
@@ -47,7 +47,7 @@ interview** and reviewed by the board.
 - Refuses home visit, monthly checks, or vet access.
 - Cannot provide **evidence** of vet access or emergency plan.
 - Any punishment-based training stance (choke/prong/shock as default).
-- Requests puppies as "payment" or implies SAPS partnership/branding.
+- Requests puppies as "payment" or implies official partnership/branding.
 - Unwilling to sign the no-breeding / sterilisation-delayed contract.
 
 ## 4. Process
@@ -69,4 +69,4 @@ interview** and reviewed by the board.
 
 ---
 
-*V1 draft. Red-flag list is non-exhaustive; board may add with a dated resolution.*
+*Draft — changes adopted by dated board resolution.*

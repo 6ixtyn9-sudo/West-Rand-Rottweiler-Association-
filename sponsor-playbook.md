@@ -1,10 +1,11 @@
-# WRRA Sponsor Playbook — V1
+# WRRA Sponsor Playbook
 
 > Protocol: **private-banking discipline** (research → brief → meeting → recap → action plan).
 > Owner discipline: **Nic** runs this like a client coverage file.
 > Companion: `sponsor-outreach-log.csv`, `cost-model.md`.
 > **No fake commitments.** This playbook describes *how* we approach sponsors. The log holds
-> *targets*, not contacts made.
+> *targets*, not contacts made. Every ask is framed as support for a **pilot supply route** —
+> WRRA-controlled breeding, rearing and pre-handover supply into the existing K9 intake pipeline.
 
 ---
 
@@ -14,7 +15,7 @@
 2. **Brief, meet, recap, plan.** Every interaction produces a written artefact.
 3. **Merit & mandate fit.** We approach funders whose CSI mandate matches
    (safety, community, youth, animals, West Rand/Gauteng).
-4. **Quiet, paper-first.** No hype, no SAPS claims, no owned-domain claims.
+4. **Quiet, paper-first.** No hype, no official-programme claims, no owned-domain claims.
 5. **Transparency.** Sponsors get the cost model and the dog ledger (anonymised).
 
 ---
@@ -28,14 +29,14 @@ Output: a one-page research note filed before any approach.
 ### Step 2 — 30-second brief
 A spoken/email opener ≤30 seconds: who we are (quiet West Rand Rottweiler welfare &
 supply association), what we do (breed/raise/track welfare-audited dogs), the ask, and why
-it fits *their* mandate. No SAPS naming beyond "existing K9 intake pipeline."
+it fits *their* mandate. Do not name the receiving service; refer only to 'the existing K9 intake pipeline (pilot)'.
 
 ### Step 3 — Meeting request
 Warm intro preferred. Clear agenda, ~30 min, offer in-person on the West Rand. State the
 single ask upfront.
 
 ### Step 4 — Recap email (with links)
-Within 48h: thank, restate what was said, attach links to `standards-v1.md`,
+Within 48h: thank, restate what was said, attach links to `standards.md`,
 `custodian-scorecard.md`, `cost-model.md`, and the placeholder site `index.html`.
 Captures decisions and open items.
 
@@ -61,6 +62,8 @@ A short table: action, owner, due date. Logged in `sponsor-outreach-log.csv`.
 
 ## 3. The ask ladder (suggested)
 
+Every ask below is framed as support for a **pilot supply route** — not an official programme.
+
 1. **In-kind first** (chips, feed, vet, transport) — reduces `cost_per_accepted` directly.
 2. **Litter sponsorship** — name a cohort (no puppy "ownership"; recognition only, per
    welfare rules). ≈R43,800/base cohort (see `cost-model.md`).
@@ -75,14 +78,15 @@ A short table: action, owner, due date. Logged in `sponsor-outreach-log.csv`.
 
 - **Subject:** Sustainable K9 welfare & supply pilot — West Rand (Rottweiler association)
 - **Opening (30s brief):** Quiet West Rand community association breeding/raising
-  welfare-audited Rottweilers to replenish the *existing* K9 intake pipeline. Not a one-off.
+  welfare-audited Rottweilers to replenish the *existing* K9 intake pipeline via a
+  **pilot supply route**. Not a one-off.
 - **The ask:** a **sustainable pilot** — a defined cohort with **quarterly reporting**,
   **hands-on days** for your team, and a **mandate-fit check** before any commitment.
 - **Why fit:** community safety + animal welfare + local (Gauteng/West Rand) footprint.
-- **Proof we are serious:** `standards-v1.md` (welfare non-negotiables, no docking, no
+- **Proof we are serious:** `standards.md` (welfare non-negotiables, no docking, no
   punishment training), `custodian-scorecard.md`, `cost-model.md` (target <R100k/accepted),
   and transparent `dog-ledger.csv`.
-- **Boundaries stated up front:** unofficial; no SAPS branding/claims; no fake commitments.
+- **Boundaries stated up front:** unofficial pilot; no official-programme claims; no fake commitments.
 - **Next step:** 30-min call; if mandate fits, build a one-cohort pilot proposal with owner
   and dates.
 
@@ -90,7 +94,7 @@ A short table: action, owner, due date. Logged in `sponsor-outreach-log.csv`.
 
 ## 5. Anti-patterns (do NOT do)
 
-- Don't name SAPS as partner/endorser. Don't use SAPS logo/branding.
+- Don't name any receiving service as partner/endorser. No official insignia or branding, ever.
 - Don't claim `WRA.co.za` is live/owned (placeholder only).
 - Don't offer puppies as payment or recognition.
 - Don't invent decision-makers, commitments, or prior meetings in the log.
@@ -108,4 +112,4 @@ A short table: action, owner, due date. Logged in `sponsor-outreach-log.csv`.
 
 ---
 
-*V1 draft. Pipeline only; zero outreach completed at time of writing.*
+*Draft — changes adopted by dated board resolution.*
