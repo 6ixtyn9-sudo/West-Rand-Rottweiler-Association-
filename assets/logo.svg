@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="West Rand Rottweiler Association placeholder logo">
+  <title>WRRA placeholder logo — Rottweiler + shield (no police insignia)</title>
+
+  <!-- Shield -->
+  <path d="M60 60 L340 60 L340 250 Q340 370 200 470 Q60 370 60 250 Z"
+        fill="#1f2a44" stroke="#0e1626" stroke-width="6"/>
+  <path d="M84 86 L316 86 L316 246 Q316 348 200 436 Q84 348 84 246 Z"
+        fill="none" stroke="#c8852b" stroke-width="3" opacity="0.8"/>
+
+  <!-- Rottweiler head emblem (stylised, no insignia) -->
+  <g transform="translate(200 210)">
+    <!-- Ears -->
+    <path d="M-58 -78 L-92 -150 L-18 -104 Z" fill="#111111"/>
+    <path d="M58 -78 L92 -150 L18 -104 Z" fill="#111111"/>
+    <!-- Head -->
+    <ellipse cx="0" cy="0" rx="74" ry="86" fill="#161616"/>
+    <!-- Tan eyebrow markings -->
+    <ellipse cx="-30" cy="-26" rx="20" ry="13" fill="#c8852b"/>
+    <ellipse cx="30" cy="-26" rx="20" ry="13" fill="#c8852b"/>
+    <!-- Tan muzzle/cheek markings -->
+    <path d="M-46 36 Q0 8 46 36 Q40 86 0 92 Q-40 86 -46 36 Z" fill="#c8852b" opacity="0.92"/>
+    <!-- Snout -->
+    <ellipse cx="0" cy="46" rx="34" ry="30" fill="#0c0c0c"/>
+    <!-- Nose -->
+    <ellipse cx="0" cy="40" rx="14" ry="10" fill="#000000"/>
+    <!-- Eyes -->
+    <circle cx="-30" cy="-24" r="6" fill="#0c0c0c"/>
+    <circle cx="30" cy="-24" r="6" fill="#0c0c0c"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="200" y="492" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="34" font-weight="bold" fill="#1f2a44" letter-spacing="2">WRRA</text>
+
+  <!-- Subtitle outside shield -->
+  <text x="200" y="40" text-anchor="middle" font-family="Georgia, serif"
+        font-size="15" fill="#1f2a44">WEST RAND ROTTWEILER ASSOCIATION</text>
+  <text x="200" y="478" text-anchor="middle" font-family="Georgia, serif"
+        font-size="11" fill="#7a7a7a">wra.co.za (placeholder — not yet owned)</text>
+</svg>
