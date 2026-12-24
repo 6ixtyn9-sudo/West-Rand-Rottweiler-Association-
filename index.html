@@ -3,50 +3,328 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>West Rand Rottweiler Association (WRRA) — placeholder</title>
-  <meta name="description" content="West Rand Rottweiler Association: a quiet, paper-first community organisation breeding, raising, and tracking welfare-audited Rottweilers. Placeholder site.">
+  <title>West Rand Rottweiler Association (WRRA)</title>
+  <meta name="description" content="West Rand Rottweiler Association: a quiet, paper-first, Black-led West Rand community organisation breeding, raising, and tracking welfare-audited Rottweilers. Unofficial pilot — pre-operational, paper-first.">
+  <!-- Theme init: runs BEFORE CSS so the first paint is always the stored preference (default light). -->
+  <script>
+    (function () {
+      var t = 'light';
+      try { t = localStorage.getItem('acebear-theme') || 'light'; } catch (e) {}
+      if (t !== 'dark') t = 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Libre+Franklin:wght@400;500;600;700&display=swap">
   <style>
-    :root{
-      --navy:#1f2a44; --tan:#c8852b; --ink:#222; --muted:#666; --line:#e3e3e3;
-      --bg:#f7f7f5; --card:#fff;
+    :root {
+      --navy: #141414;
+      --navy-deep: #080808;
+      --paper: #DBDBDB;
+      --white: #F7F7F7;
+      --ink: #262626;
+      --muted: #404040;
+      --heading: #1C1C1C;
+      --line: rgba(20, 20, 20, .16);
+      --header-bg: rgba(219, 219, 219, .94);
+      --shadow-card: 0 24px 60px rgba(0, 0, 0, .14);
+      --radius: 3px;
+      --accent: #6E5B24;
+      --flag-bg: #FDECEA;
+      --flag-ink: #8A1F1F;
+      --flag-line: #F3BCB8;
+      --panel-ink: #DBDBDB;
+      --panel-muted: #A3A3A3;
+      --panel-line: rgba(237, 237, 237, .18);
+      color-scheme: light;
     }
-    *{box-sizing:border-box}
-    body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.6}
-    a{color:var(--tan);text-decoration:none}
-    a:hover{text-decoration:underline}
-    header.site{border-bottom:1px solid var(--line);background:var(--card)}
-    .bar{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-    .bar img{height:54px;width:auto}
-    .brand b{display:block;font-size:1.15rem;color:var(--navy)}
-    .brand span{font-size:.8rem;color:var(--muted)}
-    nav.top{max-width:960px;margin:0 auto;padding:0 20px 10px;display:flex;gap:16px;flex-wrap:wrap;font-size:.92rem}
-    nav.top a{color:var(--navy)}
-    main{max-width:960px;margin:0 auto;padding:24px 20px 60px}
-    section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 24px;margin:18px 0;scroll-margin-top:90px}
-    h2{color:var(--navy);margin-top:0;border-bottom:2px solid var(--tan);padding-bottom:6px}
-    h3{color:var(--navy)}
-    ul{margin:0 0 0 1.1em;padding:0}
-    .hero{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-    .hero img{height:150px;width:auto}
-    .pill{display:inline-block;background:#fff4e6;color:#8a5410;border:1px solid #f0c890;padding:3px 10px;border-radius:999px;font-size:.8rem}
-    .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-    @media(max-width:680px){.grid{grid-template-columns:1fr}}
-    .card{border:1px solid var(--line);border-radius:8px;padding:14px 16px;background:#fcfcfb}
-    .card h3{margin:.2em 0}
-    .flag{background:#fdecea;color:#8a1f1f;border:1px solid #f3bcb8;padding:12px 14px;border-radius:8px;font-size:.92rem}
-    footer{max-width:960px;margin:0 auto;padding:24px 20px 60px;color:var(--muted);font-size:.85rem}
-    code{background:#eee;padding:1px 5px;border-radius:4px}
+    [data-theme="dark"] {
+      --paper: #101010;
+      --white: #1E1E1E;
+      --ink: #B9B9B9;
+      --muted: #A3A3A3;
+      --heading: #C6C6C6;
+      --line: rgba(237, 237, 237, .18);
+      --header-bg: rgba(16, 16, 16, .92);
+      --shadow-card: 0 24px 60px rgba(0, 0, 0, .5);
+      --accent: #C2A44E;
+      --flag-bg: rgba(226, 59, 59, .10);
+      --flag-ink: #E8A0A0;
+      --flag-line: rgba(226, 59, 59, .35);
+      color-scheme: dark;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Libre Franklin', 'Helvetica Neue', Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    strong { color: var(--heading); }
+
+    /* ---------- header ---------- */
+    header.site {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--header-bg);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .bar {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .bar .mark { height: 46px; width: auto; display: block; }
+    .brand { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .brand .name {
+      font-family: 'Archivo Black', 'Arial Black', sans-serif;
+      font-size: .98rem;
+      line-height: 1.15;
+      color: var(--heading);
+      letter-spacing: .01em;
+    }
+    .brand .sub {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+      font-size: .74rem;
+      color: var(--muted);
+    }
+    #theme-toggle {
+      margin-left: auto;
+      width: 48px;
+      height: 48px;
+      flex: 0 0 48px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      background: var(--white);
+      color: var(--heading);
+      border-radius: var(--radius);
+      cursor: pointer;
+      padding: 0;
+    }
+    #theme-toggle:hover { border-color: var(--accent); }
+    #theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    #theme-toggle:active { transform: scale(.95); }
+    #theme-toggle .i { width: 21px; height: 21px; display: block; }
+    #theme-toggle .i-sun { display: block; }
+    #theme-toggle .i-moon { display: none; }
+    [data-theme="dark"] #theme-toggle .i-sun { display: none; }
+    [data-theme="dark"] #theme-toggle .i-moon { display: block; }
+    html.theme-ready #theme-toggle .i {
+      transition: transform .25s ease, background-color .45s ease, color .45s ease, border-color .45s ease;
+    }
+    #theme-toggle:hover .i { transform: rotate(-12deg) scale(1.08); }
+
+    nav.top {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px 10px;
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: .9rem;
+    }
+    nav.top a { color: var(--muted); font-weight: 500; }
+    nav.top a:hover { color: var(--heading); }
+
+    /* ---------- logo variant swap: dark mark on light theme, light mark on dark theme ---------- */
+    .mark--light { display: none; }
+    [data-theme="dark"] .mark--dark { display: none; }
+    [data-theme="dark"] .mark--light { display: block; }
+
+    /* ---------- layout ---------- */
+    main { max-width: 1040px; margin: 0 auto; padding: 26px 20px 70px; }
+    section {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      margin: 20px 0;
+      scroll-margin-top: 110px;
+    }
+    h2 {
+      font-size: 1.32rem;
+      color: var(--heading);
+      margin: 0 0 .7em;
+      padding-bottom: .5em;
+      border-bottom: 1px solid var(--line);
+      letter-spacing: .01em;
+    }
+    h3 { color: var(--heading); font-size: 1.02rem; margin: .2em 0; }
+    p { margin: .6em 0; }
+    ul { margin: .4em 0 .8em; padding-left: 1.2em; }
+    li { margin: .3em 0; }
+    code {
+      background: var(--paper);
+      padding: 1px 6px;
+      border-radius: var(--radius);
+      font-size: .9em;
+    }
+
+    /* ---------- hero: dark panel (always dark, like the family hero panel) ---------- */
+    .hero-panel {
+      background: var(--navy-deep);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-card);
+      padding: 44px 40px;
+      color: var(--panel-ink);
+    }
+    .hero-panel h2 { color: #F7F7F7; border-bottom-color: var(--panel-line); }
+    .hero-panel strong { color: #F7F7F7; }
+    .hero-panel a { color: #C2A44E; }
+    .hero-lockup {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .hero-lockup .mark { height: 158px; width: auto; display: block; }
+    .wordmark {
+      font-family: 'Archivo Black', 'Arial Black', sans-serif;
+      color: #F7F7F7;
+      line-height: 1.06;
+      letter-spacing: .015em;
+      text-transform: uppercase;
+    }
+    .wordmark span { display: block; font-size: clamp(1.45rem, 4.2vw, 2.55rem); }
+
+    /* ---------- pills, cards, flag ---------- */
+    .pill {
+      display: inline-block;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      color: var(--muted);
+      border-radius: var(--radius);
+      padding: 3px 11px;
+      font-size: .76rem;
+      margin: 0 4px 6px 0;
+    }
+    .hero-panel .pill {
+      background: transparent;
+      border-color: var(--panel-line);
+      color: var(--panel-muted);
+    }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 14px; }
+    @media (max-width: 680px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      background: var(--paper);
+      box-shadow: var(--shadow-card);
+    }
+    .flag {
+      background: var(--flag-bg);
+      color: var(--flag-ink);
+      border: 1px solid var(--flag-line);
+      border-radius: var(--radius);
+      padding: 13px 15px;
+      font-size: .92rem;
+      margin-top: 14px;
+    }
+
+    /* ---------- footer ---------- */
+    footer {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 10px 20px 64px;
+      color: var(--muted);
+      font-size: .85rem;
+      border-top: 1px solid var(--line);
+    }
+    .foot-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 22px 0 14px;
+    }
+    .foot-lockup .mark { height: 44px; width: auto; display: block; }
+    .foot-lockup .name {
+      font-family: 'Archivo Black', 'Arial Black', sans-serif;
+      font-size: .8rem;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      color: var(--heading);
+      line-height: 1.3;
+    }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--accent); }
+
+    /* ---------- theme transitions: ON only after html.theme-ready (double rAF) ---------- */
+    html.theme-ready body,
+    html.theme-ready body * {
+      transition: background-color .45s ease, color .45s ease, border-color .45s ease;
+    }
+    html.theme-ready .eye-glint { transition: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      html.theme-ready body,
+      html.theme-ready body * { transition: none !important; }
+      #theme-toggle:hover .i { transform: none; }
+    }
   </style>
 </head>
 <body>
   <header class="site">
     <div class="bar">
-      <img src="assets/logo.svg" alt="WRRA placeholder logo: Rottweiler head on a shield">
+      <svg class="mark" viewBox="0 0 400 500" role="img" aria-label="WRRA mark: Rottweiler head in profile inside a shield">
+        <title>WRRA mark</title>
+        <g class="mark--dark">
+          <path d="M60 66 Q60 60 66 60 H334 Q340 60 340 66 L340 252 C340 356 282 414 200 468 C118 414 60 356 60 252 Z" fill="#141414"/>
+          <path d="M74 80 Q74 74 80 74 H320 Q326 74 326 80 L326 250 C326 344 274 396 200 446 C126 396 74 344 74 250 Z" fill="none" stroke="#B09437" stroke-width="3" opacity="0.5"/>
+          <g transform="matrix(1.06 0 0 1.06 -20 -15)">
+            <path d="M118 350 C106 306 104 248 122 200 C136 162 158 144 186 144 C204 144 217 149 227 161 C238 173 260 183 288 192 C297 196 307 201 311 210 C315 219 314 230 306 236 C298 241 288 243 279 243 C272 247 267 250 264 255 C271 261 278 265 281 271 C270 278 252 283 234 285 C212 288 192 297 176 311 C160 326 148 344 140 366 L118 350 Z" fill="#DBDBDB"/>
+            <path d="M152 156 C146 184 149 218 162 243 C170 257 192 254 198 238 C205 214 203 178 196 150" fill="none" stroke="#141414" stroke-width="6" stroke-linecap="round"/>
+            <path d="M292 207 C301 204 310 209 311 217 C312 226 305 232 297 231 C290 230 286 223 287 215 Z" fill="#141414"/>
+            <path d="M264 255 C254 259 245 261 237 261" fill="none" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+            <ellipse cx="243" cy="183" rx="12" ry="6.5" fill="#141414" transform="rotate(-8 243 183)"/>
+            <ellipse cx="251" cy="207" rx="11" ry="7.5" fill="#141414" transform="rotate(-8 251 207)"/>
+            <ellipse class="eye-glint" data-eye-glint cx="251" cy="207" rx="7.5" ry="4.5" fill="#B09437" transform="rotate(-8 251 207)"/>
+          </g>
+        </g>
+        <g class="mark--light">
+          <path d="M60 66 Q60 60 66 60 H334 Q340 60 340 66 L340 252 C340 356 282 414 200 468 C118 414 60 356 60 252 Z" fill="#F7F7F7"/>
+          <path d="M74 80 Q74 74 80 74 H320 Q326 74 326 80 L326 250 C326 344 274 396 200 446 C126 396 74 344 74 250 Z" fill="none" stroke="#B09437" stroke-width="3" opacity="0.5"/>
+          <g transform="matrix(1.06 0 0 1.06 -20 -15)">
+            <path d="M118 350 C106 306 104 248 122 200 C136 162 158 144 186 144 C204 144 217 149 227 161 C238 173 260 183 288 192 C297 196 307 201 311 210 C315 219 314 230 306 236 C298 241 288 243 279 243 C272 247 267 250 264 255 C271 261 278 265 281 271 C270 278 252 283 234 285 C212 288 192 297 176 311 C160 326 148 344 140 366 L118 350 Z" fill="#101010"/>
+            <path d="M152 156 C146 184 149 218 162 243 C170 257 192 254 198 238 C205 214 203 178 196 150" fill="none" stroke="#F7F7F7" stroke-width="6" stroke-linecap="round"/>
+            <path d="M292 207 C301 204 310 209 311 217 C312 226 305 232 297 231 C290 230 286 223 287 215 Z" fill="#101010"/>
+            <path d="M264 255 C254 259 245 261 237 261" fill="none" stroke="#F7F7F7" stroke-width="5" stroke-linecap="round"/>
+            <ellipse cx="243" cy="183" rx="12" ry="6.5" fill="#F7F7F7" transform="rotate(-8 243 183)"/>
+            <ellipse cx="251" cy="207" rx="11" ry="7.5" fill="#F7F7F7" transform="rotate(-8 251 207)"/>
+            <ellipse class="eye-glint" data-eye-glint cx="251" cy="207" rx="7.5" ry="4.5" fill="#B09437" transform="rotate(-8 251 207)"/>
+          </g>
+        </g>
+      </svg>
       <div class="brand">
-        <b>West Rand Rottweiler Association</b>
-        <span>WRRA · <span class="pill">wra.co.za — placeholder, not yet owned</span></span>
+        <span class="name">West Rand Rottweiler Association</span>
+        <span class="sub">WRRA · <span class="pill">wra.co.za — placeholder, not yet owned</span></span>
       </div>
+      <button id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme" title="Switch theme">
+        <svg class="i i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"></path>
+        </svg>
+        <svg class="i i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+        </svg>
+      </button>
     </div>
     <nav class="top">
       <a href="#mission">Mission</a>
@@ -60,20 +338,37 @@
 
   <main>
     <section id="mission">
-      <h2>Mission</h2>
-      <div class="hero">
-        <img src="assets/logo.svg" alt="WRRA logo placeholder">
-        <div>
-          <p>A quiet, paper-first, Black-led West Rand community organisation building a
-          <strong>sustainable, self-replenishing supply of welfare-audited Rottweilers</strong>
-          into the <em>existing national K9 intake pipeline (pilot supply route)</em>.</p>
-          <p><strong>Unofficial pilot.</strong> Pre-operational, paper-first. Not an official programme.</p>
-
-  <p>Not a one-off donation — a planned, accountable supply until the need is met, then
-          we step back. We breed, raise, track, and supply. We do not speak for the recipient's
-          internal processes.</p>
-          <p><span class="pill">Rottweilers only</span> <span class="pill">Unofficial · no recipient branding</span></p>
+      <div class="hero-panel">
+        <div class="hero-lockup">
+          <svg class="mark" viewBox="0 0 400 500" role="img" aria-label="WRRA lockup mark: Rottweiler head in profile inside a shield">
+            <title>WRRA mark</title>
+            <path d="M60 66 Q60 60 66 60 H334 Q340 60 340 66 L340 252 C340 356 282 414 200 468 C118 414 60 356 60 252 Z" fill="#F7F7F7"/>
+            <path d="M74 80 Q74 74 80 74 H320 Q326 74 326 80 L326 250 C326 344 274 396 200 446 C126 396 74 344 74 250 Z" fill="none" stroke="#B09437" stroke-width="3" opacity="0.5"/>
+            <g transform="matrix(1.06 0 0 1.06 -20 -15)">
+              <path d="M118 350 C106 306 104 248 122 200 C136 162 158 144 186 144 C204 144 217 149 227 161 C238 173 260 183 288 192 C297 196 307 201 311 210 C315 219 314 230 306 236 C298 241 288 243 279 243 C272 247 267 250 264 255 C271 261 278 265 281 271 C270 278 252 283 234 285 C212 288 192 297 176 311 C160 326 148 344 140 366 L118 350 Z" fill="#101010"/>
+              <path d="M152 156 C146 184 149 218 162 243 C170 257 192 254 198 238 C205 214 203 178 196 150" fill="none" stroke="#F7F7F7" stroke-width="6" stroke-linecap="round"/>
+              <path d="M292 207 C301 204 310 209 311 217 C312 226 305 232 297 231 C290 230 286 223 287 215 Z" fill="#101010"/>
+              <path d="M264 255 C254 259 245 261 237 261" fill="none" stroke="#F7F7F7" stroke-width="5" stroke-linecap="round"/>
+              <ellipse cx="243" cy="183" rx="12" ry="6.5" fill="#F7F7F7" transform="rotate(-8 243 183)"/>
+              <ellipse cx="251" cy="207" rx="11" ry="7.5" fill="#F7F7F7" transform="rotate(-8 251 207)"/>
+              <ellipse class="eye-glint" data-eye-glint cx="251" cy="207" rx="7.5" ry="4.5" fill="#B09437" transform="rotate(-8 251 207)"/>
+            </g>
+          </svg>
+          <div class="wordmark" aria-hidden="true">
+            <span>West Rand</span>
+            <span>Rottweiler</span>
+            <span>Association</span>
+          </div>
         </div>
+        <h2>Mission</h2>
+        <p>A quiet, paper-first, Black-led West Rand community organisation building a
+        <strong>sustainable, self-replenishing supply of welfare-audited Rottweilers</strong>
+        into the <em>existing national K9 intake pipeline (pilot supply route)</em>.</p>
+        <p><strong>Unofficial pilot.</strong> Pre-operational, paper-first. Not an official programme.</p>
+        <p>Not a one-off donation — a planned, accountable supply until the need is met, then
+        we step back. We breed, raise, track, and supply. We do not speak for the recipient's
+        internal processes.</p>
+        <p><span class="pill">Rottweilers only</span> <span class="pill">Unofficial · no recipient branding</span></p>
       </div>
     </section>
 
@@ -135,7 +430,7 @@
 
     <section id="contact">
       <h2>Contact</h2>
-      <p>This is a placeholder site. For now, outreach and questions are handled through the
+      <p>This site is pre-operational. For now, outreach and questions are handled through the
       association's founding team. A contact address will be published once the placeholder domain
       <code>wra.co.za</code> is acquired.</p>
       <p>Repository (source of truth): <a href="https://github.com/6ixtyn9-sudo/West-Rand-Rottweiler-Association-">github.com/6ixtyn9-sudo/West-Rand-Rottweiler-Association-</a></p>
@@ -143,7 +438,39 @@
   </main>
 
   <footer>
-    <p>Placeholder branding. <strong>wra.co.za is not yet owned</strong> — shown only as a planned domain.
+    <div class="foot-lockup">
+      <svg class="mark" viewBox="0 0 400 500" role="img" aria-label="WRRA mark">
+        <title>WRRA mark</title>
+        <g class="mark--dark">
+          <path d="M60 66 Q60 60 66 60 H334 Q340 60 340 66 L340 252 C340 356 282 414 200 468 C118 414 60 356 60 252 Z" fill="#141414"/>
+          <path d="M74 80 Q74 74 80 74 H320 Q326 74 326 80 L326 250 C326 344 274 396 200 446 C126 396 74 344 74 250 Z" fill="none" stroke="#B09437" stroke-width="3" opacity="0.5"/>
+          <g transform="matrix(1.06 0 0 1.06 -20 -15)">
+            <path d="M118 350 C106 306 104 248 122 200 C136 162 158 144 186 144 C204 144 217 149 227 161 C238 173 260 183 288 192 C297 196 307 201 311 210 C315 219 314 230 306 236 C298 241 288 243 279 243 C272 247 267 250 264 255 C271 261 278 265 281 271 C270 278 252 283 234 285 C212 288 192 297 176 311 C160 326 148 344 140 366 L118 350 Z" fill="#DBDBDB"/>
+            <path d="M152 156 C146 184 149 218 162 243 C170 257 192 254 198 238 C205 214 203 178 196 150" fill="none" stroke="#141414" stroke-width="6" stroke-linecap="round"/>
+            <path d="M292 207 C301 204 310 209 311 217 C312 226 305 232 297 231 C290 230 286 223 287 215 Z" fill="#141414"/>
+            <path d="M264 255 C254 259 245 261 237 261" fill="none" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+            <ellipse cx="243" cy="183" rx="12" ry="6.5" fill="#141414" transform="rotate(-8 243 183)"/>
+            <ellipse cx="251" cy="207" rx="11" ry="7.5" fill="#141414" transform="rotate(-8 251 207)"/>
+            <ellipse class="eye-glint" data-eye-glint cx="251" cy="207" rx="7.5" ry="4.5" fill="#B09437" transform="rotate(-8 251 207)"/>
+          </g>
+        </g>
+        <g class="mark--light">
+          <path d="M60 66 Q60 60 66 60 H334 Q340 60 340 66 L340 252 C340 356 282 414 200 468 C118 414 60 356 60 252 Z" fill="#F7F7F7"/>
+          <path d="M74 80 Q74 74 80 74 H320 Q326 74 326 80 L326 250 C326 344 274 396 200 446 C126 396 74 344 74 250 Z" fill="none" stroke="#B09437" stroke-width="3" opacity="0.5"/>
+          <g transform="matrix(1.06 0 0 1.06 -20 -15)">
+            <path d="M118 350 C106 306 104 248 122 200 C136 162 158 144 186 144 C204 144 217 149 227 161 C238 173 260 183 288 192 C297 196 307 201 311 210 C315 219 314 230 306 236 C298 241 288 243 279 243 C272 247 267 250 264 255 C271 261 278 265 281 271 C270 278 252 283 234 285 C212 288 192 297 176 311 C160 326 148 344 140 366 L118 350 Z" fill="#101010"/>
+            <path d="M152 156 C146 184 149 218 162 243 C170 257 192 254 198 238 C205 214 203 178 196 150" fill="none" stroke="#F7F7F7" stroke-width="6" stroke-linecap="round"/>
+            <path d="M292 207 C301 204 310 209 311 217 C312 226 305 232 297 231 C290 230 286 223 287 215 Z" fill="#101010"/>
+            <path d="M264 255 C254 259 245 261 237 261" fill="none" stroke="#F7F7F7" stroke-width="5" stroke-linecap="round"/>
+            <ellipse cx="243" cy="183" rx="12" ry="6.5" fill="#F7F7F7" transform="rotate(-8 243 183)"/>
+            <ellipse cx="251" cy="207" rx="11" ry="7.5" fill="#F7F7F7" transform="rotate(-8 251 207)"/>
+            <ellipse class="eye-glint" data-eye-glint cx="251" cy="207" rx="7.5" ry="4.5" fill="#B09437" transform="rotate(-8 251 207)"/>
+          </g>
+        </g>
+      </svg>
+      <span class="name">West Rand<br>Rottweiler Association</span>
+    </div>
+    <p>Placeholder domain: <strong>wra.co.za is not yet owned</strong> — shown only as a planned domain.
     No public claims are made about any K9 recipient; no recipient name, logo, or "partner" language is used.
     Rottweilers only. Separate from Ace Bear Security. Nothing on this site constitutes a commitment.</p>
     <p>Documents: <a href="README.md">README</a> · <a href="standards.md">standards</a> ·
@@ -151,5 +478,91 @@
     <a href="sponsor-playbook.md">sponsor-playbook</a> · <a href="dog-ledger.csv">dog-ledger.csv</a> ·
     <a href="litter-log.csv">litter-log.csv</a> · <a href="sponsor-outreach-log.csv">sponsor-outreach-log.csv</a></p>
   </footer>
+
+  <script>
+    /* Theme toggle: keeps aria-pressed / aria-label in sync, persists under the same
+       localStorage key as Ace Bear (one preference across both properties). */
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById('theme-toggle');
+      function sync() {
+        var t = root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+        btn.setAttribute('aria-pressed', t === 'dark' ? 'true' : 'false');
+        btn.setAttribute('aria-label', t === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+        btn.setAttribute('title', t === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+      }
+      sync();
+      btn.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('acebear-theme', next); } catch (e) {}
+        sync();
+        if (window.__rwFlare) window.__rwFlare();
+      });
+      /* Double rAF: only after first paint does html.theme-ready switch transitions on —
+         no flash or fade on first paint. */
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () { root.classList.add('theme-ready'); });
+      });
+    })();
+  </script>
+  <script>
+    /* Gold eye — the family signature: subtle emergency double-flash strobe
+       (red/blue bursts, dark-lens gaps, ~60ms snaps). Paused on hidden tabs;
+       static gold under prefers-reduced-motion; theme toggles trigger a flare restart. */
+    (function () {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var eyes = document.querySelectorAll('[data-eye-glint]');
+      if (!eyes.length) return;
+      var GOLD = '#B09437', RED = '#E23B3B', BLUE = '#3F6FE0';
+      var seq = [
+        [RED, 60, 1], [null, 60, 0], [RED, 60, 1], [GOLD, 420, 1],
+        [BLUE, 60, 1], [null, 60, 0], [BLUE, 60, 1], [GOLD, 2600, 1]
+      ];
+      var i = 0, timer = null, running = false;
+      function paint(cell) {
+        for (var k = 0; k < eyes.length; k++) {
+          var e = eyes[k];
+          if (cell[0] === null) {
+            e.setAttribute('fill-opacity', '0');
+          } else {
+            e.setAttribute('fill', cell[0]);
+            e.setAttribute('fill-opacity', String(cell[2]));
+          }
+        }
+      }
+      function tick() {
+        if (document.hidden) { running = false; return; }
+        var c = seq[i % seq.length]; i++;
+        paint(c);
+        timer = setTimeout(tick, c[1]);
+      }
+      function start() {
+        if (running) return;
+        running = true; i = 0;
+        paint([GOLD, 0, 1]);
+        timer = setTimeout(tick, 300);
+      }
+      function stop() { running = false; clearTimeout(timer); }
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) stop(); else start();
+      });
+      window.__rwFlare = function () {
+        stop();
+        var f = [['#FFFFFF', 60, 1], [null, 50, 0], [GOLD, 80, 1], [null, 50, 0]], k = 0;
+        (function step() {
+          if (k < f.length) {
+            var d = f[k][1];
+            paint(f[k]); k++;
+            setTimeout(step, d);
+          } else {
+            paint([GOLD, 0, 1]);
+            start();
+          }
+        })();
+      };
+      start();
+    })();
+  </script>
 </body>
 </html>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="West Rand Rottweiler Association mark">
+  <title>WRRA mark — Rottweiler head in profile inside a shield (light variant)</title>
+
+  <!-- Shield -->
+  <path d="M60 66 Q60 60 66 60 H334 Q340 60 340 66 L340 252 C340 356 282 414 200 468 C118 414 60 356 60 252 Z"
+        fill="#F7F7F7"/>
+  <!-- Gold keyline (family accent) -->
+  <path d="M74 80 Q74 74 80 74 H320 Q326 74 326 80 L326 250 C326 344 274 396 200 446 C126 396 74 344 74 250 Z"
+        fill="none" stroke="#B09437" stroke-width="3" opacity="0.5"/>
+
+  <g transform="matrix(1.06 0 0 1.06 -20 -15)">
+    <!-- Rottweiler head, side profile facing right: blocky muzzle, heavy jaw -->
+    <path d="M118 350
+             C106 306 104 248 122 200
+             C136 162 158 144 186 144
+             C204 144 217 149 227 161
+             C238 173 260 183 288 192
+             C297 196 307 201 311 210
+             C315 219 314 230 306 236
+             C298 241 288 243 279 243
+             C272 247 267 250 264 255
+             C271 261 278 265 281 271
+             C270 278 252 283 234 285
+             C212 288 192 297 176 311
+             C160 326 148 344 140 366
+             L118 350 Z"
+          fill="#101010"/>
+
+    <!-- Natural (uncropped) drop ear: keyline only -->
+    <path d="M152 156 C146 184 149 218 162 243 C170 257 192 254 198 238 C205 214 203 178 196 150"
+          fill="none" stroke="#F7F7F7" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Nose (black on black — defined by the blunt silhouette) -->
+    <path d="M292 207 C301 204 310 209 311 217 C312 226 305 232 297 231 C290 230 286 223 287 215 Z"
+          fill="#101010"/>
+
+    <!-- Mouth seam -->
+    <path d="M264 255 C254 259 245 261 237 261" fill="none" stroke="#F7F7F7"
+          stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Eyebrow pip (rust point) -->
+    <ellipse cx="243" cy="183" rx="12" ry="6.5" fill="#F7F7F7" transform="rotate(-8 243 183)"/>
+
+    <!-- Eye: light lens + gold glint (strobed by JS on the page; static gold in this file) -->
+    <ellipse cx="251" cy="207" rx="11" ry="7.5" fill="#F7F7F7" transform="rotate(-8 251 207)"/>
+    <ellipse cx="251" cy="207" rx="7.5" ry="4.5" fill="#B09437" transform="rotate(-8 251 207)"/>
+  </g>
+</svg>
