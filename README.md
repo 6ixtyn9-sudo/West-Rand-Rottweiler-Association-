@@ -9,7 +9,7 @@
 
 A quiet, paper-first, Black-led West Rand community organisation building a
 **sustainable, self-replenishing supply of welfare-audited Rottweilers** into the
-**the existing national K9 intake pipeline (pilot supply route)**.
+**existing K9 intake (unofficial pilot supply route)**.
 
 This repository is the **credibility layer** for that mission: the standards, the
 accounting, the governance path, and the public face. It is deliberately low-hype.
@@ -19,7 +19,7 @@ accounting, the governance path, and the public face. It is deliberately low-hyp
 ## 1. Mission
 
 To produce, raise, and track **proper, welfare-audited Rottweilers** and to feed them,
-in a planned and accountable way, into the **existing** national K9 intake pipeline (pilot supply route) —
+in a planned and accountable way, into the **existing** K9 intake (unofficial pilot supply route),
 not as a one-off donation, but as a **replenishing supply** until the intake need is met and receiving units confirm satisfaction.
 
 - National need is estimated at **≈500 dogs**.
