@@ -326,7 +326,7 @@ input, textarea { caret-color: var(--accent); }
 }
 .hero__title {
   font-family: var(--font-display);
-  font-size: clamp(3.4rem, 7.2vw, 6rem);
+  font-size: clamp(3.4rem, 6.2vw, 5.2rem);
   font-weight: 700;
   line-height: 1.02;
   letter-spacing: -0.015em;
@@ -684,7 +684,11 @@ html.theme-ready .site-header {
   .site-footer__grid { grid-template-columns: 1fr 1fr; }
 }
 
-@media (max-width: 920px) {
+/* Full nav only where it genuinely fits (measured: the single-line
+   lockup + nav + CTA overflow the 1240px wrap below ~1240px viewport).
+   Below that the header is brand + toggles, with this panel menu. */
+@media (max-width: 1240px) {
+  .site-header__inner { gap: 20px; }
   .nav-toggle { display: inline-flex; }
   .site-nav {
     display: none;
@@ -704,7 +708,9 @@ html.theme-ready .site-header {
   .site-nav__list a { display: block; padding-block: 14px; border-bottom: 1px solid var(--line); font-size: 14px; }
   .site-nav__list a::after { display: none; }
   .site-nav__cta { margin-top: 20px; }
+}
 
+@media (max-width: 920px) {
   .hero__grid,
   .about__grid,
   .coverage__grid,
@@ -870,6 +876,19 @@ p { text-wrap: pretty; }
   .principles { max-width: 680px; gap: 28px; }
 }
 
+/* Wide screens: full nav with a deliberate two-line wordmark lockup.
+   Measured with the real fonts: lockup 250px + toggle 42 + nav 680
+   + gaps 40 = 1,094px, inside the 1,142px content width at 1241px
+   viewport (and the 1,240px wrap above that). */
+@media (min-width: 1241px) {
+  .site-header__inner { gap: 20px; }
+  .brand__name { font-size: 17px; white-space: normal; max-width: 250px; line-height: 1.08; letter-spacing: 0; }
+  .site-nav { gap: 16px; }
+  .site-nav__list { gap: 16px; }
+  .site-nav__list a { font-size: 11.5px; letter-spacing: 0.1em; }
+  .site-nav__cta { padding-inline: 16px; }
+}
+
 /* Small tablets / large phones: ease the wordmark down before it
    starts to crowd the header buttons. */
 @media (max-width: 760px) {
@@ -880,9 +899,9 @@ p { text-wrap: pretty; }
 @media (max-width: 640px) {
   .section { padding-block: 56px; scroll-margin-top: 88px; }
   .site-header__inner { gap: 14px; padding-block: 12px; }
-  .brand__mark { height: 36px; }
-  .brand__name { font-size: 13.5px; line-height: 1.18; }
-  .brand__sub { font-size: 8.5px; letter-spacing: 0.22em; margin-top: 2px; }
+  .brand__mark { height: 44px; }
+  .brand__name { font-size: 15px; line-height: 1.08; }
+  .brand__sub { display: none; }
 
   .hero__title { font-size: clamp(2.35rem, 10vw, 3.4rem); }
   .section-head h2 { font-size: clamp(1.95rem, 7.5vw, 2.35rem); }
@@ -902,7 +921,7 @@ p { text-wrap: pretty; }
   .about__facts-list > div { flex-direction: column; align-items: flex-start; gap: 2px; }
   .about__facts-list dd { text-align: left; }
 
-  .site-footer__col a { white-space: normal; }
+  .site-footer__col a { white-space: normal; display: inline-block; padding-block: 6px; }
 }
 
 /* Very small phones: credential facts stack full-width, and the
@@ -912,9 +931,14 @@ p { text-wrap: pretty; }
   .credential-strip { grid-template-columns: 1fr; gap: 18px; }
   .credential-strip > div + div { border-top: 1px solid var(--line); padding-top: 18px; }
 }
-@media (max-width: 480px) {
-  .brand__sub { display: none; }
-  .brand__mark { height: 34px; }
+@media (max-width: 400px) {
+  .brand__mark { height: 40px; }
+  .brand__name { font-size: 13px; line-height: 1.1; }
+}
+@media (max-width: 340px) {
+  .site-header__inner { gap: 10px; }
+  .brand__mark { height: 36px; }
+  .brand__name { font-size: 11.5px; }
 }
 
 </style>
@@ -988,7 +1012,7 @@ p { text-wrap: pretty; }
         </div>
 
         <figure class="hero__panel reveal" aria-label="WRRA logo">
-          <img src="assets/logo.png?v=6" width="700" height="579" alt="WRRA logo: Rottweiler standing in complete side profile facing right, natural undocked tail, tan markings, above the stacked wordmark">
+          <img src="assets/logo.png?v=6" width="700" height="579" fetchpriority="high" alt="WRRA logo: Rottweiler standing in complete side profile facing right, natural undocked tail, tan markings, above the stacked wordmark">
           <figcaption class="hero__panel-caption">
             <span>Rottweilers only</span>
             <span>Unofficial · no recipient branding</span>
@@ -1071,8 +1095,8 @@ p { text-wrap: pretty; }
         </div>
         <div class="about__grid">
           <aside class="about__facts reveal">
-            <img class="about__facts-mark about__facts-mark--light" src="assets/mark.png?v=6" width="700" height="469" alt="WRRA mark: Rottweiler standing in complete side profile facing right, natural undocked tail">
-            <img class="about__facts-mark about__facts-mark--dark" src="assets/mark-light.png?v=6" width="700" height="469" alt="" aria-hidden="true">
+            <img class="about__facts-mark about__facts-mark--light" src="assets/mark.png?v=6" width="700" height="469" alt="WRRA mark: Rottweiler standing in complete side profile facing right, natural undocked tail" loading="lazy" decoding="async">
+            <img class="about__facts-mark about__facts-mark--dark" src="assets/mark-light.png?v=6" width="700" height="469" alt="" aria-hidden="true" loading="lazy" decoding="async">
             <dl class="about__facts-list">
               <div><dt>Selection</dt><dd>Scorecard, 0–2 per criterion</dd></div>
               <div><dt>Pass mark</dt><dd>≥18/24</dd></div>
@@ -1227,8 +1251,8 @@ p { text-wrap: pretty; }
             <p>Repository (source of truth): <a href="https://github.com/6ixtyn9-sudo/West-Rand-Rottweiler-Association-">github.com/6ixtyn9-sudo/West-Rand-Rottweiler-Association-</a></p>
           </div>
           <aside class="about__facts reveal">
-            <img class="about__facts-mark about__facts-mark--light" src="assets/mark.png?v=6" width="700" height="469" alt="" aria-hidden="true">
-            <img class="about__facts-mark about__facts-mark--dark" src="assets/mark-light.png?v=6" width="700" height="469" alt="WRRA mark: Rottweiler standing in complete side profile facing right, natural undocked tail">
+            <img class="about__facts-mark about__facts-mark--light" src="assets/mark.png?v=6" width="700" height="469" alt="" aria-hidden="true" loading="lazy" decoding="async">
+            <img class="about__facts-mark about__facts-mark--dark" src="assets/mark-light.png?v=6" width="700" height="469" alt="WRRA mark: Rottweiler standing in complete side profile facing right, natural undocked tail" loading="lazy" decoding="async">
             <dl class="about__facts-list">
               <div><dt>Status</dt><dd>Pre-operational</dd></div>
               <div><dt>Domain</dt><dd>wra.co.za (placeholder, not yet owned)</dd></div>
@@ -1250,8 +1274,8 @@ p { text-wrap: pretty; }
     <div class="wrap site-footer__grid">
       <div class="site-footer__brand">
         <span class="site-footer__logowrap">
-          <img class="brand__mark--light" src="assets/mark-light.png?v=6" width="700" height="469" alt="WRRA logo: Rottweiler standing in complete side profile facing right, natural undocked tail">
-          <img class="brand__mark--dark" src="assets/mark-light.png?v=6" width="700" height="469" alt="" aria-hidden="true">
+          <img class="brand__mark--light" src="assets/mark-light.png?v=6" width="700" height="469" alt="WRRA logo: Rottweiler standing in complete side profile facing right, natural undocked tail" loading="lazy" decoding="async">
+          <img class="brand__mark--dark" src="assets/mark-light.png?v=6" width="700" height="469" alt="" aria-hidden="true" loading="lazy" decoding="async">
         </span>
         <p>Placeholder domain: <strong>wra.co.za is not yet owned</strong>; shown only as a planned domain.
         No public claims are made about any K9 recipient; no recipient name, logo, or “partner” language is used.
