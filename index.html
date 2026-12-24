@@ -779,6 +779,97 @@ html.theme-ready .mobile-action-bar {
   .brand__sub { font-size: 9px; letter-spacing: 0.24em; }
 }
 
+/* ---------- Professional alignment & phone polish ---------- */
+p { text-wrap: pretty; }
+
+/* Header: theme toggle + nav form one right-aligned cluster.
+   (Previously the toggle sat beside the logo and the nav's auto
+   margin pushed only itself right.) */
+.theme-toggle { margin-left: auto; }
+.site-nav { margin-left: 0; }
+
+/* Brand must be allowed to shrink/wrap on narrow screens instead
+   of clipping against the header buttons. */
+.brand { flex-shrink: 1; min-width: 0; }
+.brand__mark { flex-shrink: 0; }
+
+/* Captions and footer bar wrap cleanly when space is tight. */
+.hero__panel-caption { flex-wrap: wrap; }
+.site-footer__bar-right { flex-wrap: wrap; }
+
+/* Long link text (repository URL) wraps instead of overflowing. */
+.about__copy a { overflow-wrap: anywhere; }
+
+/* Principles grids: standards row 2 aligns with row 1 (no indent),
+   sponsor's two principles fill two proper columns. */
+@media (min-width: 921px) {
+  #standards .principle:nth-child(4),
+  #standards .principle:nth-child(5) { border-left: 0; padding-left: 0; }
+  #standards .principle:nth-child(n+4) {
+    border-top: 1px solid var(--line);
+    padding-top: 26px;
+    margin-top: 6px;
+  }
+  #sponsor .principles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 920px;
+  }
+}
+
+/* Tablet: centre the stacked hero panel; keep stacked principle
+   text to a comfortable reading measure. */
+@media (max-width: 920px) {
+  .hero__panel { margin-inline: auto; }
+  .principles { max-width: 680px; }
+}
+
+/* Small tablets / large phones: ease the wordmark down before it
+   starts to crowd the header buttons. */
+@media (max-width: 760px) {
+  .brand__name { font-size: 16px; }
+}
+
+/* Phones */
+@media (max-width: 640px) {
+  .section { padding-block: 56px; scroll-margin-top: 88px; }
+  .site-header__inner { gap: 14px; padding-block: 12px; }
+  .brand__mark { height: 36px; }
+  .brand__name { font-size: 13.5px; line-height: 1.18; }
+  .brand__sub { font-size: 8.5px; letter-spacing: 0.22em; margin-top: 2px; }
+
+  .hero__title { font-size: clamp(2.35rem, 10vw, 3.4rem); }
+  .section-head h2 { font-size: clamp(1.95rem, 7.5vw, 2.35rem); }
+
+  .hero__panel { padding: 22px 18px 18px; }
+  .hero__panel::before { inset: 8px; }
+  .hero__panel-caption { margin-top: 20px; }
+
+  /* Long button labels wrap onto a second centred line instead
+     of overflowing the viewport. */
+  .btn { white-space: normal; }
+  .btn-row .btn { flex: 1 1 100%; }
+
+  .site-nav__list a { display: flex; align-items: center; min-height: 52px; }
+
+  /* Facts rows stack left-aligned rather than squeezing dt/dd. */
+  .about__facts-list > div { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .about__facts-list dd { text-align: left; }
+
+  .site-footer__col a { white-space: normal; }
+}
+
+/* Very small phones: credential facts stack full-width, and the
+   header drops its sub-line (already carried by the utility bar)
+   to stay compact. */
+@media (max-width: 560px) {
+  .credential-strip { grid-template-columns: 1fr; gap: 18px; }
+  .credential-strip > div + div { border-top: 1px solid var(--line); padding-top: 18px; }
+}
+@media (max-width: 480px) {
+  .brand__sub { display: none; }
+  .brand__mark { height: 34px; }
+}
+
 </style>
 </head>
 <body>
