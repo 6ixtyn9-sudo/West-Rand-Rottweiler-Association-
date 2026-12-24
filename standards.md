@@ -52,9 +52,8 @@ These are **red lines**. Breach = immediate removal + record.
 - **NO punishment-based training.** Only reward/relationship-based methods.
 - **Five Freedoms** applied to every dog, every day (see SPCA pathway §6).
 - **Monthly** supervisor **and** vet checks for all association-held and custodian-held dogs.
-- **Workload red lines** (housing, feeding, health, rest) as captured from Tobie's advisory
-  welfare wishlist — recorded in the K9-adviser interview sheet and summarised here once
-  signed off.
+- **Workload red lines** (housing, feeding, health, rest) recorded in the
+  association's welfare review and summarised here once signed off.
 - **Optional CCTV/livestream** applies **only** to association-housed dogs, and **only** if
   offered and accepted. **Never** imposed inside receiving stations or custodian homes.
 
@@ -109,8 +108,8 @@ These are **red lines**. Breach = immediate removal + record.
 
 ## 7. Adviser boundary
 
-- **Tobie (K9 adviser) is ADVISORY ONLY.** His welfare wishlist informs §2 and the interview
-  sheet but does **not** constitute operational authority.
+- **External advisers are ADVISORY ONLY.** Their welfare input informs §2 but does **not**
+  constitute operational authority.
 - Final standards adoption and any change sit with the **NPC board**, recorded and dated.
 
 ## 8. Change control

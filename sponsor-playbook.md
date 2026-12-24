@@ -1,7 +1,7 @@
 # WRRA Sponsor Playbook
 
 > Protocol: **private-banking discipline** (research → brief → meeting → recap → action plan).
-> Owner discipline: **Nic** runs this like a client coverage file.
+> Owner discipline: run like a client coverage file, with an owner and a date on every action.
 > Companion: `sponsor-outreach-log.csv`, `cost-model.md`.
 > **No fake commitments.** This playbook describes *how* we approach sponsors. The log holds
 > *targets*, not contacts made. Every ask is framed as support for a **pilot supply route** —

@@ -1,6 +1,6 @@
 # West Rand Rottweiler Association (WRRA)
 
-> **Placeholder domain:** `WRA.co.za` — **NOT yet owned.** The funder will acquire it later.
+> **Placeholder domain:** `WRA.co.za` — **NOT yet owned.**
 > Everything in this repository is built with **relative paths** and is **GitHub Pages–ready**,
 > so it works today at the repository preview URL and will drop onto the real domain unchanged.
 
@@ -23,11 +23,9 @@ in a planned and accountable way, into the **existing** K9 intake (unofficial pi
 not as a one-off donation, but as a **replenishing supply** until the intake need is met and receiving units confirm satisfaction.
 
 - National need is estimated at **≈500 dogs**.
-- **Exit criterion:** until the intake need is met and receiving units confirm satisfaction, the programme winds down
-  and focus returns to the funder's other work (Ace Bear Security — a **separate**
-  nonprofit, kept entirely distinct; see §5).
-- **Rottweilers only** in this repository. The funder may "plant the first GSD seed"
-  later in a **separate future repo**; that is out of scope here.
+- **Exit criterion:** until the intake need is met and receiving units confirm satisfaction, the programme winds down.
+  (Ace Bear Security is a **separate** nonprofit, kept entirely distinct; see §4.)
+- **Rottweilers only** in this repository.
 
 ## 2. The pilot boundary (HARD — do not cross)
 
@@ -62,10 +60,11 @@ This is the single most important rule in the project.
 | **Section 18A** | Issuing tax-deductible receipts to donors | **Only if approved**, and **ring-fenced** to WRRA activities. Never assumed. |
 
 **Entity separation is non-negotiable:**
-- WRRA is **not** Ace Bear Security and is **not** the funder's trading company.
+- WRRA is **not** Ace Bear Security and is **not** a trading company.
 - No shared branding that implies the association is a commercial arm.
-- The funder (Nick Manyika / Ace Bear) **funds** WRRA; he does **not** operate it as a
-  business unit. Tobie (K9 adviser) is **advisory only** (see `standards.md`).
+- WRRA is funded separately from Ace Bear Security and is **not** operated as a
+  business unit of any trading company. External advice is **advisory only** and carries
+  no operational authority (see `standards.md` §7).
 
 ## 5. What's in this repository
 
@@ -89,17 +88,7 @@ This is the single most important rule in the project.
 - **No official-programme claims.** See §2.
 - **No owned-domain claims.** `WRA.co.za` is marked a placeholder everywhere it appears.
 
-## 7. Founders / roles (for the record)
-
-- **Nic** — strategy, finance, tech. (Ex Land Bank; RMB credit risk; FNB private banking /
-  Islamic private banking / private wealth analyst.) Bank-style: research → brief → meeting
-  → written recap + action plan.
-- **Nick Manyika** — Ace Bear founder/funder/operator. Funds WRRA. Will "plant the first
-  GSD seed" **later**, in a **separate** future repo. Rottweilers only here.
-- **Tobie** — K9 adviser, **advisory only**. His welfare wishlist (feeding, housing, health,
-  workload red lines) is captured in an interview sheet referenced by `standards.md`.
-
-## 8. Verification status
+## 7. Verification status
 
 See the final report / PR description for: HTML parse check, CSV parse check, internal-link
 check, confirmation of no paid services / no backend, the **commit SHA**, and the
