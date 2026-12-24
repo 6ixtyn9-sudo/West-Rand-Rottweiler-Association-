@@ -1,4 +1,4 @@
-# WRRA Cost Model — V1
+# WRRA Cost Model
 
 > **Target: under R100,000 per ACCEPTED prospect.**
 > Benchmark to beat: SA Guide-Dogs trains a dog for **>R100,000**. Our breeding+raise
@@ -120,4 +120,4 @@ Once ≥6 of 8 quotes are in, replace the §2 estimates with validated figures a
 
 ---
 
-*V1 draft. All R-values are planning estimates pending Q1–Q8. Update on quote receipt.*
+*Draft — changes adopted by dated board resolution.*

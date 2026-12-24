@@ -4,9 +4,12 @@
 > Everything in this repository is built with **relative paths** and is **GitHub Pages–ready**,
 > so it works today at the repository preview URL and will drop onto the real domain unchanged.
 
+
+**Unofficial pilot.** Pre-operational, paper-first. Not an official programme.
+
 A quiet, paper-first, Black-led West Rand community organisation building a
 **sustainable, self-replenishing supply of welfare-audited Rottweilers** into the
-**existing SAPS K9 intake/donation pipeline**.
+**the existing national K9 intake pipeline (pilot supply route)**.
 
 This repository is the **credibility layer** for that mission: the standards, the
 accounting, the governance path, and the public face. It is deliberately low-hype.
@@ -16,28 +19,28 @@ accounting, the governance path, and the public face. It is deliberately low-hyp
 ## 1. Mission
 
 To produce, raise, and track **proper, welfare-audited Rottweilers** and to feed them,
-in a planned and accountable way, into the **existing** SAPS K9 donation/intake pipeline —
-not as a one-off donation, but as a **replenishing supply** until SAPS is capacitated.
+in a planned and accountable way, into the **existing** national K9 intake pipeline (pilot supply route) —
+not as a one-off donation, but as a **replenishing supply** until the intake need is met and receiving units confirm satisfaction.
 
 - National need is estimated at **≈500 dogs**.
-- **Exit criterion:** once SAPS is capacitated and satisfied, the programme winds down
+- **Exit criterion:** until the intake need is met and receiving units confirm satisfaction, the programme winds down
   and focus returns to the funder's other work (Ace Bear Security — a **separate**
   nonprofit, kept entirely distinct; see §5).
 - **Rottweilers only** in this repository. The funder may "plant the first GSD seed"
   later in a **separate future repo**; that is out of scope here.
 
-## 2. The SAPS boundary (HARD — do not cross)
+## 2. The pilot boundary (HARD — do not cross)
 
 This is the single most important rule in the project.
 
-- **Unofficial.** No public SAPS claims. No SAPS name, logo, or branding in any public
-  material. No "partner" / "partnership" language with SAPS.
-- We **breed, raise, track, and supply.** SAPS internals (selection, training, deployment)
-  are **SAPS's domain** — we do not speak for them.
+- **Unofficial pilot.** No naming of the receiving service in any public material. No 'partner'/'partnership' language. No endorsement claims. Ever.
+
+- We **breed, raise, track, and supply.** Receiving-unit internals (selection, training, deployment)
+  are **theirs alone** — we do not speak for them.
 - Communication runs **only** through the **West Rand K9 liaison officer chain**.
 - We may describe, publicly, only **external factors we control**: our breeding
   standards, welfare auditing, health testing, and transparent accounting.
-- We never imply SAPS endorsement, approval, or co-branding. Ever.
+- We never imply official endorsement, approval, or co-branding. Ever.
 
 ## 3. How we work (governance & style)
 
@@ -62,20 +65,20 @@ This is the single most important rule in the project.
 - WRRA is **not** Ace Bear Security and is **not** the funder's trading company.
 - No shared branding that implies the association is a commercial arm.
 - The funder (Nick Manyika / Ace Bear) **funds** WRRA; he does **not** operate it as a
-  business unit. Tobie (K9 adviser) is **advisory only** (see `standards-v1.md`).
+  business unit. Tobie (K9 adviser) is **advisory only** (see `standards.md`).
 
-## 5. What's in this repository (V1 deliverables)
+## 5. What's in this repository
 
 | File | What it is |
 |---|---|
-| `standards-v1.md` | Lifecycle gates, welfare non-negotiables, genetics rules, sterilisation protocol, lifetime accounting, SPCA pathway. |
+| `standards.md` | Lifecycle gates, welfare non-negotiables, genetics rules, sterilisation protocol, lifetime accounting, SPCA pathway. |
 | `custodian-scorecard.md` | Guide-Dogs–style applicant selection: criteria, 0–2 scoring, pass threshold, automatic red-flag disqualifiers. |
 | `dog-ledger.csv` | **The accounting system** — one row per dog, full lifecycle tracking. Seeded with Roxanne + Bruno (honestly, TBDs where unknown). |
 | `litter-log.csv` | Sire × dam, whelp date, born/alive counts, custodian, vet, 8-week assessment outcome. |
 | `cost-model.md` | Target **under R100,000 per accepted prospect** (Guide-Dogs >R100k is the benchmark to beat). Formula, sensitivity, quotes to validate. |
 | `sponsor-playbook.md` | Private-banking outreach protocol: research file → 30-sec brief → meeting → recap email → action plan. Includes Gift of the Givers pitch outline. |
 | `sponsor-outreach-log.csv` | Outreach pipeline: company, CSI focus, decision-maker, warm intro, ask, recap link, status, next step. |
-| `index.html` | One-page public site (static, free-hosting ready). Placeholder branding. No fake testimonials, no SAPS claims, no owned-domain claims. |
+| `index.html` | One-page public site (static, free-hosting ready). Placeholder branding. No fake testimonials, no official-programme claims, no owned-domain claims. |
 | `assets/logo.svg` | WRRA logo placeholder: Rottweiler + shield, distinct from Ace Bear, **no police insignia**. |
 
 ## 6. Honesty rules baked into this repo
@@ -83,7 +86,7 @@ This is the single most important rule in the project.
 - **TBD is a value, not a gap to hide.** Where we do not yet know a fact (e.g. Roxanne's
   DOB, Bruno's sire), the ledger says `TBD`. We never invent.
 - **No fake commitments.** The sponsor log records *targets*, not contacts made.
-- **No SAPS claims.** See §2.
+- **No official-programme claims.** See §2.
 - **No owned-domain claims.** `WRA.co.za` is marked a placeholder everywhere it appears.
 
 ## 7. Founders / roles (for the record)
@@ -94,7 +97,7 @@ This is the single most important rule in the project.
 - **Nick Manyika** — Ace Bear founder/funder/operator. Funds WRRA. Will "plant the first
   GSD seed" **later**, in a **separate** future repo. Rottweilers only here.
 - **Tobie** — K9 adviser, **advisory only**. His welfare wishlist (feeding, housing, health,
-  workload red lines) is captured in an interview sheet referenced by `standards-v1.md`.
+  workload red lines) is captured in an interview sheet referenced by `standards.md`.
 
 ## 8. Verification status
 
@@ -104,5 +107,4 @@ live/placeholder URLs.
 
 ---
 
-*This is V1 of the credibility layer. It is a living document set; version bumps are
-recorded in each file's header.*
+This is a living document set. Changes are adopted by dated board resolution; superseded wording is removed, not layered.

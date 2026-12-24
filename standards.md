@@ -1,8 +1,9 @@
-# WRRA Standards — Version 1 (V1)
+# WRRA Standards
 
 > Status: **DRAFT for adoption by the NPC board.**
 > Scope: **Rottweilers only.** West Rand Rottweiler Association.
 > Companion docs: `custodian-scorecard.md`, `dog-ledger.csv`, `litter-log.csv`, `cost-model.md`.
+> This pilot standard applies only to WRRA-controlled breeding, custodian homes, rearing and pre-handover supply.
 
 These standards are the operational backbone. They are written to be **auditable**: every
 rule maps to a field in `dog-ledger.csv` or `litter-log.csv` so compliance is a query, not
@@ -32,7 +33,7 @@ A dog moves through stages. Each gate has an **explicit exit criterion** and is 
 | `ASSESSED_8WK` | 8-week temperament/health screen | Pass/fail recorded in `litter-log.csv` | `temperament_last` |
 | `RAISING` | 8 weeks – 6 months | Monthly supervisor/vet checks | `last_vet_check` |
 | `ASSESSED_6MO` | 6-month assessment | Pass/fail + notes | `temperament_last` |
-| `PRE_HANDOVER` | 9 months – 3 years (SAPS intake window) | Final vet + temperament + health panel | `stage` |
+| `PRE_HANDOVER` | 9 months – 3 years receiving-unit intake window | Final vet + temperament + health panel | `stage` |
 | `HANDOVER` | Assessed handover to intake pipeline | Signed handover + chip transfer | `status` |
 | `FAILED` | Did not meet prospect standard | Recorded reason; enters rehoming pathway | `status` |
 | `RETIRED` | Retired from programme | Association first-refusal then SPCA pathway | `retirement_plan` |
@@ -40,7 +41,7 @@ A dog moves through stages. Each gate has an **explicit exit criterion** and is 
 **Hard minimums**
 - Puppies stay with the **dam a minimum of 10 weeks** before any placement.
 - Assessments occur at **8 weeks, 6 months, and pre-handover**.
-- SAPS accepts prospects in the window **9 months – 3 years**; we do not push younger.
+- Our supply targets the receiving-unit intake window of 9 months – 3 years; we do not push younger.
 
 ## 2. Welfare non-negotiables
 
@@ -55,7 +56,7 @@ These are **red lines**. Breach = immediate removal + record.
   welfare wishlist — recorded in the K9-adviser interview sheet and summarised here once
   signed off.
 - **Optional CCTV/livestream** applies **only** to association-housed dogs, and **only** if
-  offered and accepted. **Never** imposed inside SAPS stations or custodian homes.
+  offered and accepted. **Never** imposed inside receiving stations or custodian homes.
 
 ## 3. Genetics & breeding rules
 
@@ -114,11 +115,11 @@ These are **red lines**. Breach = immediate removal + record.
 
 ## 8. Change control
 
-- Versioned (`V1` → `V2`…). Material changes (welfare red lines, genetics caps, sterilisation
+- Material changes (welfare red lines, genetics caps, sterilisation
   protocol) require board resolution and a dated changelog note at the top of this file.
-- This file references only what WRRA controls. **SAPS internal processes are out of scope
+- This file references only what WRRA controls. **Receiving-unit internal processes are out of scope
   and out of this document.**
 
 ---
 
-*Adopted in principle: V1 draft. Board adoption date: TBD.*
+*Draft — changes adopted by dated board resolution.*
