@@ -22,9 +22,9 @@ To produce, raise, and track **proper, welfare-audited Rottweilers** and to feed
 in a planned and accountable way, into the **existing** K9 intake (unofficial pilot supply route),
 not as a one-off donation, but as a **replenishing supply** until the intake need is met and receiving units confirm satisfaction.
 
-- National need is estimated at **≈500 dogs**.
+- National need (publicly reported): SAPS indicated in **February 2026** that **~500 dogs** are required to fully capacitate K9 units across all nine provinces (press report; to be confirmed through the liaison-officer channel before any external use).
 - **Exit criterion:** until the intake need is met and receiving units confirm satisfaction, the programme winds down.
-  (Ace Bear Security is a **separate** nonprofit, kept entirely distinct; see §4.)
+  (Ace Bear Security is the Founder's **separate private security company — not a nonprofit** — kept entirely distinct; see §4.)
 - **Rottweilers only** in this repository.
 
 ## 2. The pilot boundary (HARD — do not cross)
@@ -74,7 +74,7 @@ This is the single most important rule in the project.
 | `custodian-scorecard.md` | Guide-Dogs–style applicant selection: criteria, 0–2 scoring, pass threshold, automatic red-flag disqualifiers. |
 | `dog-ledger.csv` | **The accounting system** — one row per dog, full lifecycle tracking. Seeded with Roxanne + Bruno (honestly, TBDs where unknown). |
 | `litter-log.csv` | Sire × dam, whelp date, born/alive counts, custodian, vet, 8-week assessment outcome. |
-| `cost-model.md` | Target **under R100,000 per accepted prospect** (Guide-Dogs >R100k is the benchmark to beat). Formula, sensitivity, quotes to validate. |
+| `cost-model.md` | Internal discipline metric **under R100,000 per accepted prospect** (Guide-Dogs >R100k cited as context, not a benchmark claim). Formula, sensitivity, quotes to validate. |
 | `sponsor-playbook.md` | Private-banking outreach protocol: research file → 30-sec brief → meeting → recap email → action plan. Includes Gift of the Givers pitch outline. |
 | `sponsor-outreach-log.csv` | Outreach pipeline: company, CSI focus, decision-maker, warm intro, ask, recap link, status, next step. |
 | `index.html` | One-page public site (static, free-hosting ready) with day/night theming: light first paint, stored preference, sun/moon toggle. No fake testimonials, no official-programme claims, no owned-domain claims. |
