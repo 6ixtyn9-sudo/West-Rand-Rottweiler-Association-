@@ -1035,6 +1035,16 @@ p { text-wrap: pretty; }
   .breed__glance dd { font-size: 16px; line-height: 1.45; }
   .breed__glance-foot { font-size: 13.5px; line-height: 1.6; }
 }
+
+/* Breed responsive stacking (missing media rules) */
+@media (max-width: 920px) {
+  .breed__grid { grid-template-columns: 1fr; }
+  .breed__glance { position: static; max-width: 620px; }
+}
+@media (max-width: 640px) {
+  .breed__glance dl > div { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .breed__glance dd { text-align: left; }
+}
 </style>
 </head>
 <body>
