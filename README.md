@@ -78,7 +78,7 @@ This is the single most important rule in the project.
 | `sponsor-playbook.md` | Private-banking outreach protocol: research file → 30-sec brief → meeting → recap email → action plan. Includes Gift of the Givers pitch outline. |
 | `sponsor-outreach-log.csv` | Outreach pipeline: company, CSI focus, decision-maker, warm intro, ask, recap link, status, next step. |
 | `index.html` | One-page public site (static, free-hosting ready) with day/night theming: light first paint, stored preference, sun/moon toggle. No fake testimonials, no official-programme claims, no owned-domain claims. |
-| `assets/mark.png`, `assets/mark-light.png`, `assets/favicon.png` | Association marks: Rottweiler standing in complete side profile facing right, natural undocked tail, tan markings. Dark variant for light backgrounds (transparent), pale variant for dark backgrounds (baked black); favicon transparent so it reads on any browser tab. No shield, no badge, no insignia. |
+| `assets/mark.png`, `assets/mark-light.png`, `assets/favicon.png` | Association marks: Rottweiler standing in complete side profile facing right, natural undocked tail, tan markings. Dark variant for light backgrounds (transparent), same dog on a baked #EDEDE6 paper plate for dark backgrounds (matching the hero panel); favicon transparent so it reads on any browser tab. No shield, no badge, no insignia. |
 
 ## 6. Honesty rules baked into this repo
 
